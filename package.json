@@ -1,0 +1,23 @@
+{
+  "name": "mailflow-contract",
+  "version": "0.0.0",
+  "description": "Structured regression diagnostics for transactional emails in TypeScript applications.",
+  "private": true,
+  "author": "Ahmet Nishefci",
+  "license": "MIT",
+  "type": "module",
+  "packageManager": "pnpm@12.8.1",
+  "scripts": {
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit",
+    "lint": "biome check .",
+    "build": "tsc -p tsconfig.build.json",
+    "diagnostics": "vitest run --config vitest.diagnostics.config.ts"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "2.3.8",
+    "@types/node": "24.10.1",
+    "typescript": "5.9.3",
+    "vitest": "4.1.11"
+  }
+}
